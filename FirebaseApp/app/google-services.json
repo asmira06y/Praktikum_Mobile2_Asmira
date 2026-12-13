@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "751269244030",
+    "project_id": "androidfirebaseapp-c858c",
+    "storage_bucket": "androidfirebaseapp-c858c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:751269244030:android:3554c9b06c33b736e07c2f",
+        "android_client_info": {
+          "package_name": "id.ac.polbeng.asmira.firebaseapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAEqymNZGcREYLU0UldQlREzOsLlxl3gtc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
