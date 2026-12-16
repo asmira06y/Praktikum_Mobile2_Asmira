@@ -1,0 +1,31 @@
+CREATE DATABASE IF NOT EXISTS db_jasa_online
+  CHARACTER SET utf8mb4
+  COLLATE utf8mb4_unicode_ci;
+
+USE db_jasa_online;
+
+CREATE TABLE IF NOT EXISTS tbl_user (
+  id INT AUTO_INCREMENT PRIMARY KEY,
+  nama VARCHAR(100) NOT NULL,
+  tanggal_lahir VARCHAR(50) NOT NULL,
+  jenis_kelamin VARCHAR(20) NOT NULL,
+  nomor_hp VARCHAR(25) NOT NULL,
+  alamat VARCHAR(255) NOT NULL,
+  email VARCHAR(100) NOT NULL UNIQUE,
+  password VARCHAR(255) NOT NULL,
+  gambar VARCHAR(255) NOT NULL DEFAULT ''
+);
+
+CREATE TABLE IF NOT EXISTS tbl_jasa (
+  id INT AUTO_INCREMENT PRIMARY KEY,
+  id_user INT NOT NULL,
+  nama_jasa VARCHAR(150) NOT NULL,
+  deskripsi_singkat VARCHAR(255) NOT NULL,
+  uraian_deskripsi TEXT NOT NULL,
+  rating INT NOT NULL DEFAULT 0,
+  gambar VARCHAR(255) NOT NULL DEFAULT '',
+  CONSTRAINT fk_jasa_user FOREIGN KEY (id_user)
+    REFERENCES tbl_user(id)
+    ON DELETE CASCADE
+    ON UPDATE CASCADE
+);

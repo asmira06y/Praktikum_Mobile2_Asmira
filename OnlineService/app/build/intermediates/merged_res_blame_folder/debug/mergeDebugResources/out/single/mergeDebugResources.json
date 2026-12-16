@@ -1,0 +1,290 @@
+[
+    {
+        "merged": "com.example.onlineservice.app-debug-54:/drawable_ic_baseline_wc_24.xml.flat",
+        "source": "com.example.onlineservice.app-main-56:/drawable/ic_baseline_wc_24.xml"
+    },
+    {
+        "merged": "com.example.onlineservice.app-debug-54:/mipmap-xhdpi_ic_launcher.webp.flat",
+        "source": "com.example.onlineservice.app-main-56:/mipmap-xhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.example.onlineservice.app-debug-54:/drawable-hdpi_ic_launcher_foreground.png.flat",
+        "source": "com.example.onlineservice.app-pngs-51:/drawable-hdpi/ic_launcher_foreground.png"
+    },
+    {
+        "merged": "com.example.onlineservice.app-debug-54:/layout_activity_add_jasa.xml.flat",
+        "source": "com.example.onlineservice.app-main-56:/layout/activity_add_jasa.xml"
+    },
+    {
+        "merged": "com.example.onlineservice.app-debug-54:/drawable_ic_baseline_person_24.xml.flat",
+        "source": "com.example.onlineservice.app-main-56:/drawable/ic_baseline_person_24.xml"
+    },
+    {
+        "merged": "com.example.onlineservice.app-debug-54:/drawable_side_nav_bar.xml.flat",
+        "source": "com.example.onlineservice.app-main-56:/drawable/side_nav_bar.xml"
+    },
+    {
+        "merged": "com.example.onlineservice.app-debug-54:/mipmap-xxxhdpi_ic_launcher.webp.flat",
+        "source": "com.example.onlineservice.app-main-56:/mipmap-xxxhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.example.onlineservice.app-debug-54:/drawable_button_style4.xml.flat",
+        "source": "com.example.onlineservice.app-main-56:/drawable/button_style4.xml"
+    },
+    {
+        "merged": "com.example.onlineservice.app-debug-54:/layout_activity_edit_profile.xml.flat",
+        "source": "com.example.onlineservice.app-main-56:/layout/activity_edit_profile.xml"
+    },
+    {
+        "merged": "com.example.onlineservice.app-debug-54:/mipmap-mdpi_ic_launcher_round.webp.flat",
+        "source": "com.example.onlineservice.app-main-56:/mipmap-mdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.example.onlineservice.app-debug-54:/drawable_edittextstyle2.xml.flat",
+        "source": "com.example.onlineservice.app-main-56:/drawable/edittextstyle2.xml"
+    },
+    {
+        "merged": "com.example.onlineservice.app-debug-54:/layout_app_bar_main.xml.flat",
+        "source": "com.example.onlineservice.app-main-56:/layout/app_bar_main.xml"
+    },
+    {
+        "merged": "com.example.onlineservice.app-debug-54:/drawable_ic_baseline_exit_to_app_24.xml.flat",
+        "source": "com.example.onlineservice.app-main-56:/drawable/ic_baseline_exit_to_app_24.xml"
+    },
+    {
+        "merged": "com.example.onlineservice.app-debug-54:/layout_toolbar_app_bar.xml.flat",
+        "source": "com.example.onlineservice.app-main-56:/layout/toolbar_app_bar.xml"
+    },
+    {
+        "merged": "com.example.onlineservice.app-debug-54:/layout_fragment_profile.xml.flat",
+        "source": "com.example.onlineservice.app-main-56:/layout/fragment_profile.xml"
+    },
+    {
+        "merged": "com.example.onlineservice.app-debug-54:/drawable_ic_baseline_broken_image_24.xml.flat",
+        "source": "com.example.onlineservice.app-main-56:/drawable/ic_baseline_broken_image_24.xml"
+    },
+    {
+        "merged": "com.example.onlineservice.app-debug-54:/layout_activity_splash_screen.xml.flat",
+        "source": "com.example.onlineservice.app-main-56:/layout/activity_splash_screen.xml"
+    },
+    {
+        "merged": "com.example.onlineservice.app-debug-54:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "com.example.onlineservice.app-main-56:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.example.onlineservice.app-debug-54:/drawable_ic_icons8_linkedin.xml.flat",
+        "source": "com.example.onlineservice.app-main-56:/drawable/ic_icons8_linkedin.xml"
+    },
+    {
+        "merged": "com.example.onlineservice.app-debug-54:/drawable_edittextstyle1.xml.flat",
+        "source": "com.example.onlineservice.app-main-56:/drawable/edittextstyle1.xml"
+    },
+    {
+        "merged": "com.example.onlineservice.app-debug-54:/layout_activity_register.xml.flat",
+        "source": "com.example.onlineservice.app-main-56:/layout/activity_register.xml"
+    },
+    {
+        "merged": "com.example.onlineservice.app-debug-54:/drawable_ic_baseline_delete_forever_black_24.xml.flat",
+        "source": "com.example.onlineservice.app-main-56:/drawable/ic_baseline_delete_forever_black_24.xml"
+    },
+    {
+        "merged": "com.example.onlineservice.app-debug-54:/drawable_ic_icons8_twitter.xml.flat",
+        "source": "com.example.onlineservice.app-main-56:/drawable/ic_icons8_twitter.xml"
+    },
+    {
+        "merged": "com.example.onlineservice.app-debug-54:/drawable_button_style1.xml.flat",
+        "source": "com.example.onlineservice.app-main-56:/drawable/button_style1.xml"
+    },
+    {
+        "merged": "com.example.onlineservice.app-debug-54:/drawable_ic_baseline_delete_forever_24.xml.flat",
+        "source": "com.example.onlineservice.app-main-56:/drawable/ic_baseline_delete_forever_24.xml"
+    },
+    {
+        "merged": "com.example.onlineservice.app-debug-54:/drawable-xxxhdpi_ic_launcher_foreground.png.flat",
+        "source": "com.example.onlineservice.app-pngs-51:/drawable-xxxhdpi/ic_launcher_foreground.png"
+    },
+    {
+        "merged": "com.example.onlineservice.app-debug-54:/layout_activity_edit_jasa.xml.flat",
+        "source": "com.example.onlineservice.app-main-56:/layout/activity_edit_jasa.xml"
+    },
+    {
+        "merged": "com.example.onlineservice.app-debug-54:/mipmap-xxhdpi_ic_launcher.webp.flat",
+        "source": "com.example.onlineservice.app-main-56:/mipmap-xxhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.example.onlineservice.app-debug-54:/layout_content_main.xml.flat",
+        "source": "com.example.onlineservice.app-main-56:/layout/content_main.xml"
+    },
+    {
+        "merged": "com.example.onlineservice.app-debug-54:/xml_data_extraction_rules.xml.flat",
+        "source": "com.example.onlineservice.app-main-56:/xml/data_extraction_rules.xml"
+    },
+    {
+        "merged": "com.example.onlineservice.app-debug-54:/drawable_ic_baseline_date_range_24.xml.flat",
+        "source": "com.example.onlineservice.app-main-56:/drawable/ic_baseline_date_range_24.xml"
+    },
+    {
+        "merged": "com.example.onlineservice.app-debug-54:/drawable-xxhdpi_ic_launcher_foreground.png.flat",
+        "source": "com.example.onlineservice.app-pngs-51:/drawable-xxhdpi/ic_launcher_foreground.png"
+    },
+    {
+        "merged": "com.example.onlineservice.app-debug-54:/drawable_login.png.flat",
+        "source": "com.example.onlineservice.app-main-56:/drawable/login.png"
+    },
+    {
+        "merged": "com.example.onlineservice.app-debug-54:/mipmap-xxhdpi_ic_launcher_round.webp.flat",
+        "source": "com.example.onlineservice.app-main-56:/mipmap-xxhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.example.onlineservice.app-debug-54:/drawable-anydpi-v24_ic_launcher_foreground.xml.flat",
+        "source": "com.example.onlineservice.app-pngs-51:/drawable-anydpi-v24/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "com.example.onlineservice.app-debug-54:/layout_activity_login.xml.flat",
+        "source": "com.example.onlineservice.app-main-56:/layout/activity_login.xml"
+    },
+    {
+        "merged": "com.example.onlineservice.app-debug-54:/layout_activity_main.xml.flat",
+        "source": "com.example.onlineservice.app-main-56:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.example.onlineservice.app-debug-54:/layout_fragment_service.xml.flat",
+        "source": "com.example.onlineservice.app-main-56:/layout/fragment_service.xml"
+    },
+    {
+        "merged": "com.example.onlineservice.app-debug-54:/layout_fragment_home.xml.flat",
+        "source": "com.example.onlineservice.app-main-56:/layout/fragment_home.xml"
+    },
+    {
+        "merged": "com.example.onlineservice.app-debug-54:/menu_menu_drawer.xml.flat",
+        "source": "com.example.onlineservice.app-main-56:/menu/menu_drawer.xml"
+    },
+    {
+        "merged": "com.example.onlineservice.app-debug-54:/drawable-xhdpi_ic_launcher_foreground.png.flat",
+        "source": "com.example.onlineservice.app-pngs-51:/drawable-xhdpi/ic_launcher_foreground.png"
+    },
+    {
+        "merged": "com.example.onlineservice.app-debug-54:/drawable_button_style2.xml.flat",
+        "source": "com.example.onlineservice.app-main-56:/drawable/button_style2.xml"
+    },
+    {
+        "merged": "com.example.onlineservice.app-debug-54:/drawable_ic_baseline_vpn_key_24.xml.flat",
+        "source": "com.example.onlineservice.app-main-56:/drawable/ic_baseline_vpn_key_24.xml"
+    },
+    {
+        "merged": "com.example.onlineservice.app-debug-54:/drawable-mdpi_ic_launcher_foreground.png.flat",
+        "source": "com.example.onlineservice.app-pngs-51:/drawable-mdpi/ic_launcher_foreground.png"
+    },
+    {
+        "merged": "com.example.onlineservice.app-debug-54:/drawable_linestyle.xml.flat",
+        "source": "com.example.onlineservice.app-main-56:/drawable/linestyle.xml"
+    },
+    {
+        "merged": "com.example.onlineservice.app-debug-54:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.example.onlineservice.app-main-56:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "com.example.onlineservice.app-debug-54:/drawable_ic_baseline_add_24.xml.flat",
+        "source": "com.example.onlineservice.app-main-56:/drawable/ic_baseline_add_24.xml"
+    },
+    {
+        "merged": "com.example.onlineservice.app-debug-54:/xml_backup_rules.xml.flat",
+        "source": "com.example.onlineservice.app-main-56:/xml/backup_rules.xml"
+    },
+    {
+        "merged": "com.example.onlineservice.app-debug-54:/drawable_user.png.flat",
+        "source": "com.example.onlineservice.app-main-56:/drawable/user.png"
+    },
+    {
+        "merged": "com.example.onlineservice.app-debug-54:/layout_activity_detail_jasa.xml.flat",
+        "source": "com.example.onlineservice.app-main-56:/layout/activity_detail_jasa.xml"
+    },
+    {
+        "merged": "com.example.onlineservice.app-debug-54:/drawable_repeat_background.xml.flat",
+        "source": "com.example.onlineservice.app-main-56:/drawable/repeat_background.xml"
+    },
+    {
+        "merged": "com.example.onlineservice.app-debug-54:/mipmap-xxxhdpi_ic_launcher_round.webp.flat",
+        "source": "com.example.onlineservice.app-main-56:/mipmap-xxxhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.example.onlineservice.app-debug-54:/raw_services.json.flat",
+        "source": "com.example.onlineservice.app-main-56:/raw/services.json"
+    },
+    {
+        "merged": "com.example.onlineservice.app-debug-54:/drawable_ic_launcher_background.xml.flat",
+        "source": "com.example.onlineservice.app-main-56:/drawable/ic_launcher_background.xml"
+    },
+    {
+        "merged": "com.example.onlineservice.app-debug-54:/drawable_ic_baseline_email_24.xml.flat",
+        "source": "com.example.onlineservice.app-main-56:/drawable/ic_baseline_email_24.xml"
+    },
+    {
+        "merged": "com.example.onlineservice.app-debug-54:/drawable_button_style3.xml.flat",
+        "source": "com.example.onlineservice.app-main-56:/drawable/button_style3.xml"
+    },
+    {
+        "merged": "com.example.onlineservice.app-debug-54:/drawable_ic_baseline_search_24.xml.flat",
+        "source": "com.example.onlineservice.app-main-56:/drawable/ic_baseline_search_24.xml"
+    },
+    {
+        "merged": "com.example.onlineservice.app-debug-54:/mipmap-mdpi_ic_launcher.webp.flat",
+        "source": "com.example.onlineservice.app-main-56:/mipmap-mdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.example.onlineservice.app-debug-54:/drawable_moreleaves.png.flat",
+        "source": "com.example.onlineservice.app-main-56:/drawable/moreleaves.png"
+    },
+    {
+        "merged": "com.example.onlineservice.app-debug-54:/mipmap-hdpi_ic_launcher_round.webp.flat",
+        "source": "com.example.onlineservice.app-main-56:/mipmap-hdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.example.onlineservice.app-debug-54:/layout_nav_header.xml.flat",
+        "source": "com.example.onlineservice.app-main-56:/layout/nav_header.xml"
+    },
+    {
+        "merged": "com.example.onlineservice.app-debug-54:/layout_jasa_list.xml.flat",
+        "source": "com.example.onlineservice.app-main-56:/layout/jasa_list.xml"
+    },
+    {
+        "merged": "com.example.onlineservice.app-debug-54:/mipmap-xhdpi_ic_launcher_round.webp.flat",
+        "source": "com.example.onlineservice.app-main-56:/mipmap-xhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.example.onlineservice.app-debug-54:/drawable_ic_baseline_send_24.xml.flat",
+        "source": "com.example.onlineservice.app-main-56:/drawable/ic_baseline_send_24.xml"
+    },
+    {
+        "merged": "com.example.onlineservice.app-debug-54:/drawable-ldpi_ic_launcher_foreground.png.flat",
+        "source": "com.example.onlineservice.app-pngs-51:/drawable-ldpi/ic_launcher_foreground.png"
+    },
+    {
+        "merged": "com.example.onlineservice.app-debug-54:/drawable_ic_baseline_photo_camera_24.xml.flat",
+        "source": "com.example.onlineservice.app-main-56:/drawable/ic_baseline_photo_camera_24.xml"
+    },
+    {
+        "merged": "com.example.onlineservice.app-debug-54:/mipmap-hdpi_ic_launcher.webp.flat",
+        "source": "com.example.onlineservice.app-main-56:/mipmap-hdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.example.onlineservice.app-debug-54:/drawable_ic_icons8_facebook.xml.flat",
+        "source": "com.example.onlineservice.app-main-56:/drawable/ic_icons8_facebook.xml"
+    },
+    {
+        "merged": "com.example.onlineservice.app-debug-54:/drawable_ic_baseline_phone_24.xml.flat",
+        "source": "com.example.onlineservice.app-main-56:/drawable/ic_baseline_phone_24.xml"
+    },
+    {
+        "merged": "com.example.onlineservice.app-debug-54:/drawable_ic_baseline_edit_24.xml.flat",
+        "source": "com.example.onlineservice.app-main-56:/drawable/ic_baseline_edit_24.xml"
+    },
+    {
+        "merged": "com.example.onlineservice.app-debug-54:/drawable_ic_baseline_work_24.xml.flat",
+        "source": "com.example.onlineservice.app-main-56:/drawable/ic_baseline_work_24.xml"
+    },
+    {
+        "merged": "com.example.onlineservice.app-debug-54:/drawable_ic_baseline_home_24.xml.flat",
+        "source": "com.example.onlineservice.app-main-56:/drawable/ic_baseline_home_24.xml"
+    }
+]

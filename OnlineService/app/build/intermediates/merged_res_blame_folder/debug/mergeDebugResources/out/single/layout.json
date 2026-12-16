@@ -1,0 +1,66 @@
+[
+    {
+        "merged": "com.example.onlineservice.app-mergeDebugResources-53:/layout/activity_detail_jasa.xml",
+        "source": "com.example.onlineservice.app-main-56:/layout/activity_detail_jasa.xml"
+    },
+    {
+        "merged": "com.example.onlineservice.app-mergeDebugResources-53:/layout/activity_edit_profile.xml",
+        "source": "com.example.onlineservice.app-main-56:/layout/activity_edit_profile.xml"
+    },
+    {
+        "merged": "com.example.onlineservice.app-mergeDebugResources-53:/layout/content_main.xml",
+        "source": "com.example.onlineservice.app-main-56:/layout/content_main.xml"
+    },
+    {
+        "merged": "com.example.onlineservice.app-mergeDebugResources-53:/layout/activity_register.xml",
+        "source": "com.example.onlineservice.app-main-56:/layout/activity_register.xml"
+    },
+    {
+        "merged": "com.example.onlineservice.app-mergeDebugResources-53:/layout/nav_header.xml",
+        "source": "com.example.onlineservice.app-main-56:/layout/nav_header.xml"
+    },
+    {
+        "merged": "com.example.onlineservice.app-mergeDebugResources-53:/layout/activity_login.xml",
+        "source": "com.example.onlineservice.app-main-56:/layout/activity_login.xml"
+    },
+    {
+        "merged": "com.example.onlineservice.app-mergeDebugResources-53:/layout/toolbar_app_bar.xml",
+        "source": "com.example.onlineservice.app-main-56:/layout/toolbar_app_bar.xml"
+    },
+    {
+        "merged": "com.example.onlineservice.app-mergeDebugResources-53:/layout/fragment_profile.xml",
+        "source": "com.example.onlineservice.app-main-56:/layout/fragment_profile.xml"
+    },
+    {
+        "merged": "com.example.onlineservice.app-mergeDebugResources-53:/layout/app_bar_main.xml",
+        "source": "com.example.onlineservice.app-main-56:/layout/app_bar_main.xml"
+    },
+    {
+        "merged": "com.example.onlineservice.app-mergeDebugResources-53:/layout/fragment_home.xml",
+        "source": "com.example.onlineservice.app-main-56:/layout/fragment_home.xml"
+    },
+    {
+        "merged": "com.example.onlineservice.app-mergeDebugResources-53:/layout/activity_main.xml",
+        "source": "com.example.onlineservice.app-main-56:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.example.onlineservice.app-mergeDebugResources-53:/layout/fragment_service.xml",
+        "source": "com.example.onlineservice.app-main-56:/layout/fragment_service.xml"
+    },
+    {
+        "merged": "com.example.onlineservice.app-mergeDebugResources-53:/layout/jasa_list.xml",
+        "source": "com.example.onlineservice.app-main-56:/layout/jasa_list.xml"
+    },
+    {
+        "merged": "com.example.onlineservice.app-mergeDebugResources-53:/layout/activity_edit_jasa.xml",
+        "source": "com.example.onlineservice.app-main-56:/layout/activity_edit_jasa.xml"
+    },
+    {
+        "merged": "com.example.onlineservice.app-mergeDebugResources-53:/layout/activity_add_jasa.xml",
+        "source": "com.example.onlineservice.app-main-56:/layout/activity_add_jasa.xml"
+    },
+    {
+        "merged": "com.example.onlineservice.app-mergeDebugResources-53:/layout/activity_splash_screen.xml",
+        "source": "com.example.onlineservice.app-main-56:/layout/activity_splash_screen.xml"
+    }
+]
