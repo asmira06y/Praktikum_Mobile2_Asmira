@@ -4,9 +4,7 @@
     <option name="autoReloadType" value="NONE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="87e73b62-8fea-44e5-bbe3-79f2324f9b80" name="Changes" comment="tambahan">
-      <change beforePath="$PROJECT_DIR$/../SqlLiteExample/app/src/main/java/id/ac/polbeng/asmira/sqlliteexample/MainActivity.kt" beforeDir="false" afterPath="$PROJECT_DIR$/../SqlLiteExample/app/src/main/java/id/ac/polbeng/asmira/sqlliteexample/MainActivity.kt" afterDir="false" />
-    </list>
+    <list default="true" id="87e73b62-8fea-44e5-bbe3-79f2324f9b80" name="Changes" comment="tambahan" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -15,7 +13,7 @@
   <component name="ClangdSettings">
     <option name="formatViaClangd" value="false" />
   </component>
-  <component name="ExecutionTargetManager" SELECTED_TARGET="device_and_snapshot_combo_box_target[PhysicalDevice::serial=W875UG796LD6LBDU]" />
+  <component name="ExecutionTargetManager" SELECTED_TARGET="device_and_snapshot_combo_box_target[]" />
   <component name="ExternalProjectsData">
     <projectState path="$PROJECT_DIR$">
       <ProjectState />
